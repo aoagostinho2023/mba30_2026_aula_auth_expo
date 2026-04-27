@@ -1,6 +1,6 @@
 # README - Alterações Realizadas no Projeto
 
-## Aluno
+## Alunos
 
 - Adriano de Oliveira Agostinho
 
@@ -173,7 +173,7 @@ Se estiver usando emulador ou celular, o IP deve ser o da máquina local na rede
 ---
 
 Usuario inicial para logar no backend:
-Usuaio: uedsonreis
+Usuario: uedsonreis
 Senha: 123456
 
 ---
