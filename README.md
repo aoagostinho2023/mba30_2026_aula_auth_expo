@@ -3,6 +3,7 @@
 ## Alunos
 
 - Adriano de Oliveira Agostinho
+- Jussara de Jesus Andrade
 
 ---
 
